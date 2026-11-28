@@ -10400,8 +10400,8 @@
   "properties": {
     "gap_count": 120,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-11-28T23:15:09.094213+00:00",
-    "public_data_through": "2026-11-28T23:00:09.094213+00:00"
+    "generated_at": "2026-11-28T23:20:18.100810+00:00",
+    "public_data_through": "2026-11-28T23:05:18.100810+00:00"
   },
   "type": "FeatureCollection"
 }
