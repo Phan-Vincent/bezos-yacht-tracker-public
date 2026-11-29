@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:05:19.642069+00:00",
+  "generated_at": "2026-11-29T20:10:05.599464+00:00",
   "pairing": null,
-  "public_data_through": "2026-11-29T19:50:19.642069+00:00",
+  "public_data_through": "2026-11-29T19:55:05.599464+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-11-29T19:32:43.367158+00:00",
-      "position_age_minutes": 32.6,
+      "last_accepted_position_at": "2026-11-29T19:50:44.533862+00:00",
+      "position_age_minutes": 19.4,
       "transport_status": "connected"
     }
   },
@@ -16,16 +16,16 @@
   },
   "vessels": [
     {
-      "age_minutes": 32.6,
+      "age_minutes": 19.4,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 274.4,
+        "cog": 315.5,
         "heading": 17.0,
-        "lat": -36.83883,
+        "lat": -36.83882,
         "lon": 174.75345,
-        "observed_at": "2026-11-29T19:32:43.367158+00:00",
+        "observed_at": "2026-11-29T19:50:44.533862+00:00",
         "sog": 0.0,
         "source": "aisstream"
       },
@@ -38,14 +38,14 @@
         "relation": "in_port"
       },
       "role": "primary_yacht",
-      "status": "stale",
+      "status": "current",
       "timezone": {
         "basis": "place",
         "name": "Pacific/Auckland"
       }
     },
     {
-      "age_minutes": 6585.6,
+      "age_minutes": 6590.4,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
