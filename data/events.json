@@ -3,6 +3,27 @@
     {
       "confidence": 1.0,
       "details": {
+        "dark_lat": -36.83883,
+        "dark_lon": 174.75346,
+        "episode_id": 64,
+        "gap_hours": 6.049722222222222,
+        "last_observation_at": "2026-12-01T16:29:44+00:00",
+        "lat": -36.83883,
+        "lon": 174.75345,
+        "moved_nm": 0.00048051895080309536,
+        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
+      },
+      "id": "signal-restored:64",
+      "lat": -36.83883,
+      "lon": 174.75345,
+      "occurred_at": "2026-12-01T22:32:43+00:00",
+      "type": "SIGNAL_RESTORED",
+      "vessel_id": "koru",
+      "vessel_name": "KORU"
+    },
+    {
+      "confidence": 1.0,
+      "details": {
         "episode_id": 64,
         "gap_hours": 6.007554652222222,
         "last_observation_at": "2026-12-01T16:29:44+00:00",
@@ -773,21 +794,6 @@
     {
       "confidence": 1.0,
       "details": {
-        "episode_id": 42,
-        "gap_hours": 20.916666666666668,
-        "site_url": ""
-      },
-      "id": "signal-restored:42",
-      "lat": -23.48835,
-      "lon": 152.55989,
-      "occurred_at": "2026-09-15T22:38:00+00:00",
-      "type": "SIGNAL_RESTORED",
-      "vessel_id": "koru",
-      "vessel_name": "KORU"
-    },
-    {
-      "confidence": 1.0,
-      "details": {
         "backfilled": true,
         "last_seen_in_port_at": "2026-09-13T23:35:55.336809+00:00",
         "lat": -16.858988333333333,
@@ -893,7 +899,7 @@
       "vessel_name": "KORU"
     }
   ],
-  "generated_at": "2026-12-01T22:45:11.870885+00:00",
-  "public_data_through": "2026-12-01T22:30:11.870885+00:00",
+  "generated_at": "2026-12-01T22:50:05.342144+00:00",
+  "public_data_through": "2026-12-01T22:35:05.342144+00:00",
   "schema_version": 1
 }
