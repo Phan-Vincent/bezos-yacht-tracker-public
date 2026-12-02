@@ -8500,30 +8500,6 @@
       "geometry": {
         "coordinates": [
           [
-            103.81181,
-            1.26268
-          ],
-          [
-            103.81181,
-            1.26268
-          ]
-        ],
-        "type": "LineString"
-      },
-      "properties": {
-        "ended_at": "2026-11-02T22:22:17.962085+00:00",
-        "name": "ABEONA",
-        "point_count": 2,
-        "segment_index": 0,
-        "started_at": "2026-11-02T22:19:16.883450+00:00",
-        "vessel_id": "abeona"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
             103.81182,
             1.2627
           ],
@@ -10088,8 +10064,8 @@
   "properties": {
     "gap_count": 113,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-02T22:30:15.884779+00:00",
-    "public_data_through": "2026-12-02T22:15:15.884779+00:00"
+    "generated_at": "2026-12-02T22:35:10.346890+00:00",
+    "public_data_through": "2026-12-02T22:20:10.346890+00:00"
   },
   "type": "FeatureCollection"
 }
