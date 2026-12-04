@@ -3,6 +3,27 @@
     {
       "confidence": 1.0,
       "details": {
+        "dark_lat": -36.83883,
+        "dark_lon": 174.75346,
+        "episode_id": 74,
+        "gap_hours": 5.949722222222222,
+        "last_observation_at": "2026-12-04T10:35:44+00:00",
+        "lat": -36.83883,
+        "lon": 174.75347,
+        "moved_nm": 0.00048051895080309536,
+        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
+      },
+      "id": "signal-restored:74",
+      "lat": -36.83883,
+      "lon": 174.75347,
+      "occurred_at": "2026-12-04T16:32:43+00:00",
+      "type": "SIGNAL_RESTORED",
+      "vessel_id": "koru",
+      "vessel_name": "KORU"
+    },
+    {
+      "confidence": 1.0,
+      "details": {
         "episode_id": 73,
         "gap_hours": 6.005768701388889,
         "last_observation_at": "2026-12-04T04:35:43+00:00",
@@ -477,27 +498,6 @@
     {
       "confidence": 1.0,
       "details": {
-        "dark_lat": -36.838809999999995,
-        "dark_lon": 174.75346,
-        "episode_id": 61,
-        "gap_hours": 10.600051411666668,
-        "last_observation_at": "2026-11-09T08:16:13.479500+00:00",
-        "lat": -36.83882166666667,
-        "lon": 174.75346,
-        "moved_nm": 0.0007004720422450957,
-        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
-      },
-      "id": "signal-restored:61",
-      "lat": -36.83882,
-      "lon": 174.75346,
-      "occurred_at": "2026-11-09T18:52:13.664582+00:00",
-      "type": "SIGNAL_RESTORED",
-      "vessel_id": "koru",
-      "vessel_name": "KORU"
-    },
-    {
-      "confidence": 1.0,
-      "details": {
         "dark_lat": 1.2626683333333333,
         "dark_lon": 103.811805,
         "episode_id": 59,
@@ -944,7 +944,7 @@
       "vessel_name": "KORU"
     }
   ],
-  "generated_at": "2026-12-04T16:45:05.382967+00:00",
-  "public_data_through": "2026-12-04T16:30:05.382967+00:00",
+  "generated_at": "2026-12-04T16:50:20.091472+00:00",
+  "public_data_through": "2026-12-04T16:35:20.091472+00:00",
   "schema_version": 1
 }
