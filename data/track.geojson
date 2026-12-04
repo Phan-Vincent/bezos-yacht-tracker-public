@@ -9788,8 +9788,8 @@
   "properties": {
     "gap_count": 110,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-04T13:55:06.591868+00:00",
-    "public_data_through": "2026-12-04T13:40:06.591868+00:00"
+    "generated_at": "2026-12-04T14:00:18.346640+00:00",
+    "public_data_through": "2026-12-04T13:45:18.346640+00:00"
   },
   "type": "FeatureCollection"
 }
