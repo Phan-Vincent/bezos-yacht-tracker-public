@@ -9708,8 +9708,8 @@
   "properties": {
     "gap_count": 109,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-04T19:35:11.599913+00:00",
-    "public_data_through": "2026-12-04T19:20:11.599913+00:00"
+    "generated_at": "2026-12-04T19:40:11.141604+00:00",
+    "public_data_through": "2026-12-04T19:25:11.141604+00:00"
   },
   "type": "FeatureCollection"
 }
