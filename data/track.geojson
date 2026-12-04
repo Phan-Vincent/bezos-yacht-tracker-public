@@ -9740,8 +9740,8 @@
   "properties": {
     "gap_count": 110,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-04T17:05:02.839716+00:00",
-    "public_data_through": "2026-12-04T16:50:02.839716+00:00"
+    "generated_at": "2026-12-04T17:10:14.344645+00:00",
+    "public_data_through": "2026-12-04T16:55:14.344645+00:00"
   },
   "type": "FeatureCollection"
 }
