@@ -9560,8 +9560,8 @@
   "properties": {
     "gap_count": 109,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-05T03:55:19.091748+00:00",
-    "public_data_through": "2026-12-05T03:40:19.091748+00:00"
+    "generated_at": "2026-12-05T04:00:06.095287+00:00",
+    "public_data_through": "2026-12-05T03:45:06.095287+00:00"
   },
   "type": "FeatureCollection"
 }
