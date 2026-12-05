@@ -9254,10 +9254,10 @@
     }
   ],
   "properties": {
-    "gap_count": 109,
+    "gap_count": 110,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-05T22:45:15.098675+00:00",
-    "public_data_through": "2026-12-05T22:30:15.098675+00:00"
+    "generated_at": "2026-12-05T22:50:12.342807+00:00",
+    "public_data_through": "2026-12-05T22:35:12.342807+00:00"
   },
   "type": "FeatureCollection"
 }
