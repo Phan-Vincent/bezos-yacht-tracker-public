@@ -8044,10 +8044,6 @@
             1.26267
           ],
           [
-            103.81181,
-            1.26267
-          ],
-          [
             103.8118,
             1.26267
           ],
@@ -8065,9 +8061,9 @@
       "properties": {
         "ended_at": "2026-11-05T08:16:16.919012+00:00",
         "name": "ABEONA",
-        "point_count": 5,
+        "point_count": 4,
         "segment_index": 0,
-        "started_at": "2026-11-05T05:10:17.281398+00:00",
+        "started_at": "2026-11-05T05:16:16.959271+00:00",
         "vessel_id": "abeona"
       },
       "type": "Feature"
@@ -9540,8 +9536,8 @@
   "properties": {
     "gap_count": 110,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-05T05:25:07.843617+00:00",
-    "public_data_through": "2026-12-05T05:10:07.843617+00:00"
+    "generated_at": "2026-12-05T05:30:16.840976+00:00",
+    "public_data_through": "2026-12-05T05:15:16.840976+00:00"
   },
   "type": "FeatureCollection"
 }
