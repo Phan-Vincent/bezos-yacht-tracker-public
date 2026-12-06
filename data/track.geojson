@@ -9096,8 +9096,8 @@
   "properties": {
     "gap_count": 105,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-06T11:50:04.849578+00:00",
-    "public_data_through": "2026-12-06T11:35:04.849578+00:00"
+    "generated_at": "2026-12-06T11:55:19.092689+00:00",
+    "public_data_through": "2026-12-06T11:40:19.092689+00:00"
   },
   "type": "FeatureCollection"
 }
