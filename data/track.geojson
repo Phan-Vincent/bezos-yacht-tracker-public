@@ -9046,10 +9046,10 @@
     }
   ],
   "properties": {
-    "gap_count": 100,
+    "gap_count": 101,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-07T17:40:19.597414+00:00",
-    "public_data_through": "2026-12-07T17:25:19.597414+00:00"
+    "generated_at": "2026-12-07T17:45:07.092687+00:00",
+    "public_data_through": "2026-12-07T17:30:07.092687+00:00"
   },
   "type": "FeatureCollection"
 }
