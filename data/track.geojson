@@ -9180,8 +9180,8 @@
   "properties": {
     "gap_count": 100,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-07T06:45:02.845572+00:00",
-    "public_data_through": "2026-12-07T06:30:02.845572+00:00"
+    "generated_at": "2026-12-07T06:50:20.347839+00:00",
+    "public_data_through": "2026-12-07T06:35:20.347839+00:00"
   },
   "type": "FeatureCollection"
 }
