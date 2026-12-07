@@ -9168,8 +9168,8 @@
   "properties": {
     "gap_count": 101,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-06T23:55:05.592717+00:00",
-    "public_data_through": "2026-12-06T23:40:05.592717+00:00"
+    "generated_at": "2026-12-07T00:00:03.870035+00:00",
+    "public_data_through": "2026-12-06T23:45:03.870035+00:00"
   },
   "type": "FeatureCollection"
 }
