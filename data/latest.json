@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T19:55:20.347037+00:00",
+  "generated_at": "2026-12-08T20:00:18.356441+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-08T19:40:20.347037+00:00",
+  "public_data_through": "2026-12-08T19:45:18.356441+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-08T12:06:20.565300+00:00",
-      "position_age_minutes": 469.0,
+      "last_accepted_position_at": "2026-12-08T19:43:02.110472+00:00",
+      "position_age_minutes": 17.3,
       "transport_status": "connected"
     }
   },
@@ -16,36 +16,36 @@
   },
   "vessels": [
     {
-      "age_minutes": 145.0,
+      "age_minutes": 17.3,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 197.1,
-        "heading": 18.0,
-        "lat": -36.83882,
-        "lon": 174.75347,
-        "observed_at": "2026-12-08T17:30:20+00:00",
-        "sog": 0.0,
-        "source": "vesselapi"
+        "cog": 22.0,
+        "heading": 24.0,
+        "lat": -36.83394,
+        "lon": 174.75582,
+        "observed_at": "2026-12-08T19:43:02.110472+00:00",
+        "sog": 4.6,
+        "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
       "place": {
         "country": "New Zealand",
-        "distance_nm": 0.4,
+        "distance_nm": 0.5,
         "name": "Auckland",
         "relation": "in_port"
       },
       "role": "primary_yacht",
-      "status": "stale",
+      "status": "current",
       "timezone": {
         "basis": "place",
         "name": "Pacific/Auckland"
       }
     },
     {
-      "age_minutes": 19535.6,
+      "age_minutes": 19540.6,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
