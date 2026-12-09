@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T10:20:10.093741+00:00",
+  "generated_at": "2026-12-09T10:25:06.099207+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-09T10:05:10.093741+00:00",
+  "public_data_through": "2026-12-09T10:10:06.099207+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
       "last_accepted_position_at": "2026-12-09T03:28:03.969277+00:00",
-      "position_age_minutes": 412.1,
-      "transport_status": "connected"
+      "position_age_minutes": 417.0,
+      "transport_status": "unavailable"
     }
   },
   "source_health": {
-    "aisstream": "healthy"
+    "aisstream": "unavailable"
   },
   "vessels": [
     {
-      "age_minutes": 298.1,
+      "age_minutes": 303.1,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
@@ -45,7 +45,7 @@
       }
     },
     {
-      "age_minutes": 20400.4,
+      "age_minutes": 20405.4,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
@@ -67,7 +67,7 @@
         "relation": "near"
       },
       "role": "support_vessel",
-      "status": "signal_gap",
+      "status": "source_unavailable",
       "timezone": {
         "basis": "place",
         "name": "Asia/Singapore"
