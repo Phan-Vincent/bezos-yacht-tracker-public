@@ -8940,8 +8940,8 @@
   "properties": {
     "gap_count": 97,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-09T15:10:02.594722+00:00",
-    "public_data_through": "2026-12-09T14:55:02.594722+00:00"
+    "generated_at": "2026-12-09T15:15:12.170935+00:00",
+    "public_data_through": "2026-12-09T15:00:12.170935+00:00"
   },
   "type": "FeatureCollection"
 }
