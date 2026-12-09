@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T02:30:11.850720+00:00",
+  "generated_at": "2026-12-09T02:35:18.097540+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-09T02:15:11.850720+00:00",
+  "public_data_through": "2026-12-09T02:20:18.097540+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-09T02:11:17.767808+00:00",
-      "position_age_minutes": 18.9,
+      "last_accepted_position_at": "2026-12-09T02:15:36.826970+00:00",
+      "position_age_minutes": 19.7,
       "transport_status": "connected"
     }
   },
@@ -16,24 +16,24 @@
   },
   "vessels": [
     {
-      "age_minutes": 18.9,
+      "age_minutes": 19.7,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 277.6,
-        "heading": 280.0,
-        "lat": -36.83906,
-        "lon": 174.79776,
-        "observed_at": "2026-12-09T02:11:17.767808+00:00",
-        "sog": 4.9,
+        "cog": 281.6,
+        "heading": 281.0,
+        "lat": -36.83797,
+        "lon": 174.78994,
+        "observed_at": "2026-12-09T02:15:36.826970+00:00",
+        "sog": 5.4,
         "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
       "place": {
         "country": "New Zealand",
-        "distance_nm": 1.8,
+        "distance_nm": 1.5,
         "name": "Auckland",
         "relation": "in_port"
       },
@@ -45,7 +45,7 @@
       }
     },
     {
-      "age_minutes": 19930.5,
+      "age_minutes": 19935.6,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
