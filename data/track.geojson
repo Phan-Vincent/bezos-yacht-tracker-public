@@ -18,7 +18,7 @@
         "ended_at": "2026-11-10T13:31:14.288659+00:00",
         "name": "KORU",
         "point_count": 2,
-        "segment_index": 1,
+        "segment_index": 0,
         "started_at": "2026-11-10T12:55:14.689053+00:00",
         "vessel_id": "koru"
       },
@@ -846,7 +846,7 @@
         "ended_at": "2026-11-13T01:49:15.012351+00:00",
         "name": "KORU",
         "point_count": 203,
-        "segment_index": 2,
+        "segment_index": 1,
         "started_at": "2026-11-10T15:07:13.683078+00:00",
         "vessel_id": "koru"
       },
@@ -1322,7 +1322,7 @@
         "ended_at": "2026-11-14T16:22:14.492185+00:00",
         "name": "KORU",
         "point_count": 115,
-        "segment_index": 3,
+        "segment_index": 2,
         "started_at": "2026-11-13T03:46:13+00:00",
         "vessel_id": "koru"
       },
@@ -4478,7 +4478,7 @@
         "ended_at": "2026-11-23T07:08:15.259984+00:00",
         "name": "KORU",
         "point_count": 785,
-        "segment_index": 4,
+        "segment_index": 3,
         "started_at": "2026-11-14T17:55:13.381497+00:00",
         "vessel_id": "koru"
       },
@@ -4786,7 +4786,7 @@
         "ended_at": "2026-11-24T09:32:15.949839+00:00",
         "name": "KORU",
         "point_count": 73,
-        "segment_index": 5,
+        "segment_index": 4,
         "started_at": "2026-11-23T09:08:14+00:00",
         "vessel_id": "koru"
       },
@@ -4882,7 +4882,7 @@
         "ended_at": "2026-11-24T16:50:15.770492+00:00",
         "name": "KORU",
         "point_count": 20,
-        "segment_index": 6,
+        "segment_index": 5,
         "started_at": "2026-11-24T11:11:14.711564+00:00",
         "vessel_id": "koru"
       },
@@ -5182,7 +5182,7 @@
         "ended_at": "2026-11-25T13:08:15.614107+00:00",
         "name": "KORU",
         "point_count": 71,
-        "segment_index": 7,
+        "segment_index": 6,
         "started_at": "2026-11-24T18:23:14.601453+00:00",
         "vessel_id": "koru"
       },
@@ -5330,7 +5330,7 @@
         "ended_at": "2026-11-25T23:32:14.971442+00:00",
         "name": "KORU",
         "point_count": 33,
-        "segment_index": 8,
+        "segment_index": 7,
         "started_at": "2026-11-25T14:41:14.726010+00:00",
         "vessel_id": "koru"
       },
@@ -5354,7 +5354,7 @@
         "ended_at": "2026-11-26T09:23:14.606087+00:00",
         "name": "KORU",
         "point_count": 2,
-        "segment_index": 11,
+        "segment_index": 10,
         "started_at": "2026-11-26T09:14:14+00:00",
         "vessel_id": "koru"
       },
@@ -5566,7 +5566,7 @@
         "ended_at": "2026-11-26T23:09:52.823777+00:00",
         "name": "KORU",
         "point_count": 49,
-        "segment_index": 14,
+        "segment_index": 13,
         "started_at": "2026-11-26T18:17:16+00:00",
         "vessel_id": "koru"
       },
@@ -5818,7 +5818,7 @@
         "ended_at": "2026-11-27T14:38:44.326900+00:00",
         "name": "KORU",
         "point_count": 59,
-        "segment_index": 16,
+        "segment_index": 15,
         "started_at": "2026-11-27T02:29:00+00:00",
         "vessel_id": "koru"
       },
@@ -5890,7 +5890,7 @@
         "ended_at": "2026-11-27T23:05:43.981298+00:00",
         "name": "KORU",
         "point_count": 14,
-        "segment_index": 19,
+        "segment_index": 18,
         "started_at": "2026-11-27T19:26:42.790681+00:00",
         "vessel_id": "koru"
       },
@@ -6166,7 +6166,7 @@
         "ended_at": "2026-11-28T20:02:42.741891+00:00",
         "name": "KORU",
         "point_count": 65,
-        "segment_index": 20,
+        "segment_index": 19,
         "started_at": "2026-11-28T00:44:43.087398+00:00",
         "vessel_id": "koru"
       },
@@ -6502,7 +6502,7 @@
         "ended_at": "2026-11-29T19:56:43.671743+00:00",
         "name": "KORU",
         "point_count": 80,
-        "segment_index": 21,
+        "segment_index": 20,
         "started_at": "2026-11-28T21:38:43.730108+00:00",
         "vessel_id": "koru"
       },
@@ -6582,7 +6582,7 @@
         "ended_at": "2026-11-30T04:47:42.775945+00:00",
         "name": "KORU",
         "point_count": 16,
-        "segment_index": 22,
+        "segment_index": 21,
         "started_at": "2026-11-29T21:29:44.208947+00:00",
         "vessel_id": "koru"
       },
@@ -6646,7 +6646,7 @@
         "ended_at": "2026-11-30T11:38:43.100321+00:00",
         "name": "KORU",
         "point_count": 12,
-        "segment_index": 23,
+        "segment_index": 22,
         "started_at": "2026-11-30T06:47:42+00:00",
         "vessel_id": "koru"
       },
@@ -6882,7 +6882,7 @@
         "ended_at": "2026-12-01T07:50:43.056447+00:00",
         "name": "KORU",
         "point_count": 55,
-        "segment_index": 24,
+        "segment_index": 23,
         "started_at": "2026-11-30T13:38:44+00:00",
         "vessel_id": "koru"
       },
@@ -6930,7 +6930,7 @@
         "ended_at": "2026-12-01T14:32:43.395479+00:00",
         "name": "KORU",
         "point_count": 8,
-        "segment_index": 25,
+        "segment_index": 24,
         "started_at": "2026-12-01T09:50:43.383551+00:00",
         "vessel_id": "koru"
       },
@@ -6954,7 +6954,7 @@
         "ended_at": "2026-12-01T23:50:44.555826+00:00",
         "name": "KORU",
         "point_count": 2,
-        "segment_index": 27,
+        "segment_index": 26,
         "started_at": "2026-12-01T22:32:43+00:00",
         "vessel_id": "koru"
       },
@@ -6978,7 +6978,7 @@
         "ended_at": "2026-12-05T11:29:44.254551+00:00",
         "name": "KORU",
         "point_count": 2,
-        "segment_index": 42,
+        "segment_index": 41,
         "started_at": "2026-12-05T10:32:43+00:00",
         "vessel_id": "koru"
       },
@@ -7002,7 +7002,7 @@
         "ended_at": "2026-12-06T05:05:43.087366+00:00",
         "name": "KORU",
         "point_count": 2,
-        "segment_index": 45,
+        "segment_index": 44,
         "started_at": "2026-12-06T04:35:43+00:00",
         "vessel_id": "koru"
       },
@@ -7158,7 +7158,7 @@
         "ended_at": "2026-12-07T03:31:19.037863+00:00",
         "name": "KORU",
         "point_count": 35,
-        "segment_index": 47,
+        "segment_index": 46,
         "started_at": "2026-12-06T16:32:42+00:00",
         "vessel_id": "koru"
       },
@@ -7186,7 +7186,7 @@
         "ended_at": "2026-12-08T12:06:20.565300+00:00",
         "name": "KORU",
         "point_count": 3,
-        "segment_index": 53,
+        "segment_index": 52,
         "started_at": "2026-12-08T11:27:21+00:00",
         "vessel_id": "koru"
       },
@@ -7510,7 +7510,7 @@
         "ended_at": "2026-12-09T03:28:03.969277+00:00",
         "name": "KORU",
         "point_count": 77,
-        "segment_index": 55,
+        "segment_index": 54,
         "started_at": "2026-12-08T19:43:02.110472+00:00",
         "vessel_id": "koru"
       },
@@ -8530,10 +8530,10 @@
     }
   ],
   "properties": {
-    "gap_count": 97,
+    "gap_count": 96,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-10T11:20:15.373911+00:00",
-    "public_data_through": "2026-12-10T11:05:15.373911+00:00"
+    "generated_at": "2026-12-10T11:25:16.092187+00:00",
+    "public_data_through": "2026-12-10T11:10:16.092187+00:00"
   },
   "type": "FeatureCollection"
 }
