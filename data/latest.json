@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T23:20:07.870476+00:00",
+  "generated_at": "2026-12-10T23:25:04.339439+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-10T23:05:07.870476+00:00",
+  "public_data_through": "2026-12-10T23:10:04.339439+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-10T23:03:31.269896+00:00",
-      "position_age_minutes": 16.6,
+      "last_accepted_position_at": "2026-12-10T23:05:31.080342+00:00",
+      "position_age_minutes": 19.6,
       "transport_status": "connected"
     }
   },
@@ -16,24 +16,24 @@
   },
   "vessels": [
     {
-      "age_minutes": 16.6,
+      "age_minutes": 19.6,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 49.4,
-        "heading": 46.0,
-        "lat": -36.62653,
-        "lon": 174.95405,
-        "observed_at": "2026-12-10T23:03:31.269896+00:00",
-        "sog": 8.9,
+        "cog": 51.1,
+        "heading": 47.0,
+        "lat": -36.62335,
+        "lon": 174.95882,
+        "observed_at": "2026-12-10T23:05:31.080342+00:00",
+        "sog": 9.0,
         "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
       "place": {
         "country": "New Zealand",
-        "distance_nm": 10.5,
+        "distance_nm": 10.6,
         "name": "Waiheke Island",
         "relation": "near"
       },
@@ -45,7 +45,7 @@
       }
     },
     {
-      "age_minutes": 22620.4,
+      "age_minutes": 22625.3,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
