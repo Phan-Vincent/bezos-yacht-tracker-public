@@ -17,10 +17,6 @@
           ],
           [
             174.75346,
-            -36.83882
-          ],
-          [
-            174.75346,
             -36.83881
           ],
           [
@@ -129,9 +125,9 @@
       "properties": {
         "ended_at": "2026-11-10T11:07:14.512682+00:00",
         "name": "KORU",
-        "point_count": 30,
+        "point_count": 29,
         "segment_index": 0,
-        "started_at": "2026-11-10T00:10:14.589077+00:00",
+        "started_at": "2026-11-10T00:25:14.734982+00:00",
         "vessel_id": "koru"
       },
       "type": "Feature"
@@ -7672,10 +7668,6 @@
             1.26267
           ],
           [
-            103.8118,
-            1.26267
-          ],
-          [
             103.81181,
             1.26267
           ],
@@ -7725,9 +7717,9 @@
       "properties": {
         "ended_at": "2026-11-10T04:58:17.646848+00:00",
         "name": "ABEONA",
-        "point_count": 16,
+        "point_count": 15,
         "segment_index": 0,
-        "started_at": "2026-11-10T00:13:16.822852+00:00",
+        "started_at": "2026-11-10T00:16:17.074308+00:00",
         "vessel_id": "abeona"
       },
       "type": "Feature"
@@ -8796,8 +8788,8 @@
   "properties": {
     "gap_count": 98,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-10T00:25:04.126875+00:00",
-    "public_data_through": "2026-12-10T00:10:04.126875+00:00"
+    "generated_at": "2026-12-10T00:30:11.840761+00:00",
+    "public_data_through": "2026-12-10T00:15:11.840761+00:00"
   },
   "type": "FeatureCollection"
 }
