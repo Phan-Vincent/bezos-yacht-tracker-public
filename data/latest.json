@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-10T17:50:09.092598+00:00",
+  "generated_at": "2026-12-10T17:55:10.870280+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-10T17:35:09.092598+00:00",
+  "public_data_through": "2026-12-10T17:40:10.870280+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
       "last_accepted_position_at": "2026-12-09T03:28:03.969277+00:00",
-      "position_age_minutes": 2302.1,
-      "transport_status": "connected"
+      "position_age_minutes": 2307.1,
+      "transport_status": "unavailable"
     }
   },
   "source_health": {
-    "aisstream": "healthy"
+    "aisstream": "unavailable"
   },
   "vessels": [
     {
-      "age_minutes": 370.1,
+      "age_minutes": 375.1,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
@@ -38,14 +38,14 @@
         "relation": "in_port"
       },
       "role": "primary_yacht",
-      "status": "signal_gap",
+      "status": "source_unavailable",
       "timezone": {
         "basis": "place",
         "name": "Pacific/Auckland"
       }
     },
     {
-      "age_minutes": 22290.4,
+      "age_minutes": 22295.4,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
@@ -67,7 +67,7 @@
         "relation": "near"
       },
       "role": "support_vessel",
-      "status": "signal_gap",
+      "status": "source_unavailable",
       "timezone": {
         "basis": "place",
         "name": "Asia/Singapore"
