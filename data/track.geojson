@@ -8440,8 +8440,8 @@
   "properties": {
     "gap_count": 95,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-10T18:35:14.097886+00:00",
-    "public_data_through": "2026-12-10T18:20:14.097886+00:00"
+    "generated_at": "2026-12-10T18:40:19.352874+00:00",
+    "public_data_through": "2026-12-10T18:25:19.352874+00:00"
   },
   "type": "FeatureCollection"
 }
