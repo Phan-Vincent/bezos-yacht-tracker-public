@@ -8442,10 +8442,10 @@
     }
   ],
   "properties": {
-    "gap_count": 94,
+    "gap_count": 95,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-10T18:00:13.095780+00:00",
-    "public_data_through": "2026-12-10T17:45:13.095780+00:00"
+    "generated_at": "2026-12-10T18:05:13.095980+00:00",
+    "public_data_through": "2026-12-10T17:50:13.095980+00:00"
   },
   "type": "FeatureCollection"
 }
