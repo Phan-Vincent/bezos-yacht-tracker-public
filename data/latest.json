@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T03:15:11.589362+00:00",
+  "generated_at": "2026-12-11T03:20:19.601339+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-11T03:00:11.589362+00:00",
+  "public_data_through": "2026-12-11T03:05:19.601339+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-11T02:57:22.667545+00:00",
-      "position_age_minutes": 17.8,
+      "last_accepted_position_at": "2026-12-11T03:00:31.959930+00:00",
+      "position_age_minutes": 19.8,
       "transport_status": "connected"
     }
   },
@@ -16,24 +16,24 @@
   },
   "vessels": [
     {
-      "age_minutes": 17.8,
+      "age_minutes": 19.8,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 6.3,
+        "cog": 4.9,
         "heading": 2.0,
-        "lat": -35.97593,
-        "lon": 174.92781,
-        "observed_at": "2026-12-11T02:57:22.667545+00:00",
-        "sog": 12.2,
+        "lat": -35.96533,
+        "lon": 174.92915,
+        "observed_at": "2026-12-11T03:00:31.959930+00:00",
+        "sog": 12.1,
         "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
       "place": {
         "country": "New Zealand",
-        "distance_nm": 23.8,
+        "distance_nm": 24.1,
         "name": "Port Fitzroy",
         "relation": "near"
       },
@@ -45,7 +45,7 @@
       }
     },
     {
-      "age_minutes": 22855.5,
+      "age_minutes": 22860.6,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
