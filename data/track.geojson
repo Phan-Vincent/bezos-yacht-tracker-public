@@ -8320,8 +8320,8 @@
   "properties": {
     "gap_count": 94,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-11T17:40:02.848267+00:00",
-    "public_data_through": "2026-12-11T17:25:02.848267+00:00"
+    "generated_at": "2026-12-11T17:45:03.848477+00:00",
+    "public_data_through": "2026-12-11T17:30:03.848477+00:00"
   },
   "type": "FeatureCollection"
 }
