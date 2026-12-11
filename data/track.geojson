@@ -8,10 +8,6 @@
             -36.83881
           ],
           [
-            174.75346,
-            -36.83881
-          ],
-          [
             174.75347,
             -36.83882
           ],
@@ -697,9 +693,9 @@
       "properties": {
         "ended_at": "2026-11-13T01:49:15.012351+00:00",
         "name": "KORU",
-        "point_count": 172,
+        "point_count": 171,
         "segment_index": 0,
-        "started_at": "2026-11-11T01:52:14.034682+00:00",
+        "started_at": "2026-11-11T02:25:14.435069+00:00",
         "vessel_id": "koru"
       },
       "type": "Feature"
@@ -7534,14 +7530,22 @@
           [
             174.94824,
             -36.20911
+          ],
+          [
+            174.94637,
+            -36.19013
+          ],
+          [
+            174.94578,
+            -36.18403
           ]
         ],
         "type": "LineString"
       },
       "properties": {
-        "ended_at": "2026-12-11T01:46:20.866593+00:00",
+        "ended_at": "2026-12-11T01:54:01.132601+00:00",
         "name": "KORU",
-        "point_count": 41,
+        "point_count": 43,
         "segment_index": 60,
         "started_at": "2026-12-10T21:15:41.136665+00:00",
         "vessel_id": "koru"
@@ -7551,10 +7555,6 @@
     {
       "geometry": {
         "coordinates": [
-          [
-            103.81181,
-            1.26267
-          ],
           [
             103.81179,
             1.26266
@@ -7605,9 +7605,9 @@
       "properties": {
         "ended_at": "2026-11-11T07:49:16.991922+00:00",
         "name": "ABEONA",
-        "point_count": 12,
+        "point_count": 11,
         "segment_index": 0,
-        "started_at": "2026-11-11T01:52:17.046683+00:00",
+        "started_at": "2026-11-11T02:58:17.380926+00:00",
         "vessel_id": "abeona"
       },
       "type": "Feature"
@@ -8500,8 +8500,8 @@
   "properties": {
     "gap_count": 96,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-11T02:05:10.597904+00:00",
-    "public_data_through": "2026-12-11T01:50:10.597904+00:00"
+    "generated_at": "2026-12-11T02:10:08.341448+00:00",
+    "public_data_through": "2026-12-11T01:55:08.341448+00:00"
   },
   "type": "FeatureCollection"
 }
