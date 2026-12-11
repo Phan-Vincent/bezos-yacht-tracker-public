@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:50:10.355713+00:00",
+  "generated_at": "2026-12-11T00:55:18.104335+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-11T00:35:10.355713+00:00",
+  "public_data_through": "2026-12-11T00:40:18.104335+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-11T00:15:41.607221+00:00",
-      "position_age_minutes": 34.5,
+      "last_accepted_position_at": "2026-12-11T00:35:23.987674+00:00",
+      "position_age_minutes": 19.9,
       "transport_status": "connected"
     }
   },
@@ -16,36 +16,36 @@
   },
   "vessels": [
     {
-      "age_minutes": 34.5,
+      "age_minutes": 19.9,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 5.7,
-        "heading": 2.0,
-        "lat": -36.44631,
-        "lon": 175.02903,
-        "observed_at": "2026-12-11T00:15:41.607221+00:00",
-        "sog": 9.7,
+        "cog": 343.0,
+        "heading": 342.0,
+        "lat": -36.39574,
+        "lon": 175.01258,
+        "observed_at": "2026-12-11T00:35:23.987674+00:00",
+        "sog": 9.6,
         "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
       "place": {
         "country": "New Zealand",
-        "distance_nm": 20.6,
-        "name": "Waiheke Island",
+        "distance_nm": 21.8,
+        "name": "Port Fitzroy",
         "relation": "near"
       },
       "role": "primary_yacht",
-      "status": "stale",
+      "status": "current",
       "timezone": {
         "basis": "place",
         "name": "Pacific/Auckland"
       }
     },
     {
-      "age_minutes": 22710.4,
+      "age_minutes": 22715.6,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
