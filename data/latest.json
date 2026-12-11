@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T07:10:11.597995+00:00",
+  "generated_at": "2026-12-11T07:15:12.594625+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-11T06:55:11.597995+00:00",
+  "public_data_through": "2026-12-11T07:00:12.594625+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
       "last_accepted_position_at": "2026-12-11T05:05:22.020944+00:00",
-      "position_age_minutes": 124.8,
+      "position_age_minutes": 129.8,
       "transport_status": "connected"
     }
   },
@@ -16,36 +16,31 @@
   },
   "vessels": [
     {
-      "age_minutes": 124.8,
+      "age_minutes": 114.9,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 0.9,
-        "heading": 0.0,
-        "lat": -35.54252,
-        "lon": 174.92921,
-        "observed_at": "2026-12-11T05:05:22.020944+00:00",
-        "sog": 12.3,
-        "source": "aisstream"
+        "cog": 2.0,
+        "heading": 359.0,
+        "lat": -35.49145,
+        "lon": 174.93042,
+        "observed_at": "2026-12-11T05:20:21+00:00",
+        "sog": 12.4,
+        "source": "vesselapi"
       },
       "mmsi": "319225400",
       "name": "KORU",
-      "place": {
-        "country": "New Zealand",
-        "distance_nm": 29.5,
-        "name": "Whangarei Harbour",
-        "relation": "near"
-      },
+      "place": null,
       "role": "primary_yacht",
       "status": "stale",
       "timezone": {
-        "basis": "place",
-        "name": "Pacific/Auckland"
+        "basis": "nautical",
+        "name": "Etc/GMT-12"
       }
     },
     {
-      "age_minutes": 23090.5,
+      "age_minutes": 23095.5,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
