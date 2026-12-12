@@ -8208,8 +8208,8 @@
   "properties": {
     "gap_count": 94,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-12T01:20:12.090453+00:00",
-    "public_data_through": "2026-12-12T01:05:12.090453+00:00"
+    "generated_at": "2026-12-12T01:25:11.597239+00:00",
+    "public_data_through": "2026-12-12T01:10:11.597239+00:00"
   },
   "type": "FeatureCollection"
 }
