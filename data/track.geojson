@@ -8008,8 +8008,8 @@
   "properties": {
     "gap_count": 91,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-12T11:40:02.596832+00:00",
-    "public_data_through": "2026-12-12T11:25:02.596832+00:00"
+    "generated_at": "2026-12-12T11:45:01.120541+00:00",
+    "public_data_through": "2026-12-12T11:30:01.120541+00:00"
   },
   "type": "FeatureCollection"
 }
