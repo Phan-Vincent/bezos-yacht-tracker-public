@@ -8028,8 +8028,8 @@
   "properties": {
     "gap_count": 92,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-12T09:50:07.599395+00:00",
-    "public_data_through": "2026-12-12T09:35:07.599395+00:00"
+    "generated_at": "2026-12-12T09:55:03.096108+00:00",
+    "public_data_through": "2026-12-12T09:40:03.096108+00:00"
   },
   "type": "FeatureCollection"
 }
