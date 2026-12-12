@@ -8168,8 +8168,8 @@
   "properties": {
     "gap_count": 94,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-12T03:20:09.091556+00:00",
-    "public_data_through": "2026-12-12T03:05:09.091556+00:00"
+    "generated_at": "2026-12-12T03:25:10.092118+00:00",
+    "public_data_through": "2026-12-12T03:10:10.092118+00:00"
   },
   "type": "FeatureCollection"
 }
