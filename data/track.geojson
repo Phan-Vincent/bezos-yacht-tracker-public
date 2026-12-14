@@ -7080,8 +7080,8 @@
   "properties": {
     "gap_count": 79,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-14T16:50:26.456115+00:00",
-    "public_data_through": "2026-12-14T16:35:26.456115+00:00"
+    "generated_at": "2026-12-14T16:55:15.711575+00:00",
+    "public_data_through": "2026-12-14T16:40:15.711575+00:00"
   },
   "type": "FeatureCollection"
 }
