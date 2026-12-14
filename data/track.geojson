@@ -7240,8 +7240,8 @@
   "properties": {
     "gap_count": 82,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-14T09:00:17.398759+00:00",
-    "public_data_through": "2026-12-14T08:45:17.398759+00:00"
+    "generated_at": "2026-12-14T09:05:21.999082+00:00",
+    "public_data_through": "2026-12-14T08:50:21.999082+00:00"
   },
   "type": "FeatureCollection"
 }
