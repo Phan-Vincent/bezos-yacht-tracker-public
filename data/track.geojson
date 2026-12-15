@@ -6928,8 +6928,8 @@
   "properties": {
     "gap_count": 79,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-15T05:30:03.971981+00:00",
-    "public_data_through": "2026-12-15T05:15:03.971981+00:00"
+    "generated_at": "2026-12-15T05:35:08.166874+00:00",
+    "public_data_through": "2026-12-15T05:20:08.166874+00:00"
   },
   "type": "FeatureCollection"
 }
