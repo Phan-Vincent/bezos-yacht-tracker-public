@@ -6888,8 +6888,8 @@
   "properties": {
     "gap_count": 79,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-15T08:55:13.894543+00:00",
-    "public_data_through": "2026-12-15T08:40:13.894543+00:00"
+    "generated_at": "2026-12-15T09:00:22.074678+00:00",
+    "public_data_through": "2026-12-15T08:45:22.074678+00:00"
   },
   "type": "FeatureCollection"
 }
