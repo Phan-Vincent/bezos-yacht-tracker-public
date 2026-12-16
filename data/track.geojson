@@ -6348,8 +6348,8 @@
   "properties": {
     "gap_count": 76,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-16T12:35:20.265455+00:00",
-    "public_data_through": "2026-12-16T12:20:20.265455+00:00"
+    "generated_at": "2026-12-16T12:40:13.201645+00:00",
+    "public_data_through": "2026-12-16T12:25:13.201645+00:00"
   },
   "type": "FeatureCollection"
 }
