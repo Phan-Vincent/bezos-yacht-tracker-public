@@ -3,6 +3,22 @@
     {
       "confidence": 1.0,
       "details": {
+        "episode_id": 92,
+        "gap_hours": 6.006576003888889,
+        "last_observation_at": "2026-12-17T08:16:24+00:00",
+        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
+      },
+      "id": "signal-gap:92",
+      "lat": -18.54991,
+      "lon": 146.73772,
+      "occurred_at": "2026-12-17T14:16:47.673614+00:00",
+      "type": "SIGNAL_GAP",
+      "vessel_id": "koru",
+      "vessel_name": "KORU"
+    },
+    {
+      "confidence": 1.0,
+      "details": {
         "dark_lat": -20.235983,
         "dark_lon": 149.278312,
         "episode_id": 91,
@@ -434,27 +450,6 @@
       "lon": 174.75345,
       "occurred_at": "2026-12-07T17:30:29.394032+00:00",
       "type": "SIGNAL_GAP",
-      "vessel_id": "koru",
-      "vessel_name": "KORU"
-    },
-    {
-      "confidence": 1.0,
-      "details": {
-        "dark_lat": -36.83883,
-        "dark_lon": 174.75345,
-        "episode_id": 81,
-        "gap_hours": 5.9494444444444445,
-        "last_observation_at": "2026-12-07T11:30:22+00:00",
-        "lat": -36.83882,
-        "lon": 174.75346,
-        "moved_nm": 0.0007690150746238161,
-        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
-      },
-      "id": "signal-restored:81",
-      "lat": -36.83882,
-      "lon": 174.75346,
-      "occurred_at": "2026-12-07T17:27:20+00:00",
-      "type": "SIGNAL_RESTORED",
       "vessel_id": "koru",
       "vessel_name": "KORU"
     },
@@ -974,7 +969,7 @@
       "vessel_name": "KORU"
     }
   ],
-  "generated_at": "2026-12-17T14:30:17.808475+00:00",
-  "public_data_through": "2026-12-17T14:15:17.808475+00:00",
+  "generated_at": "2026-12-17T14:35:05.925559+00:00",
+  "public_data_through": "2026-12-17T14:20:05.925559+00:00",
   "schema_version": 1
 }
