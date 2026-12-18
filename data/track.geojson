@@ -5450,10 +5450,10 @@
     }
   ],
   "properties": {
-    "gap_count": 73,
+    "gap_count": 74,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-18T22:30:15.192729+00:00",
-    "public_data_through": "2026-12-18T22:15:15.192729+00:00"
+    "generated_at": "2026-12-18T22:35:30.430348+00:00",
+    "public_data_through": "2026-12-18T22:20:30.430348+00:00"
   },
   "type": "FeatureCollection"
 }

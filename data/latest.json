@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T22:30:15.192729+00:00",
+  "generated_at": "2026-12-18T22:35:30.430348+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-18T22:15:15.192729+00:00",
+  "public_data_through": "2026-12-18T22:20:30.430348+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-17T07:55:53.784952+00:00",
-      "position_age_minutes": 2314.4,
+      "last_accepted_position_at": "2026-12-18T22:17:45.929938+00:00",
+      "position_age_minutes": 17.7,
       "transport_status": "connected"
     }
   },
@@ -16,7 +16,7 @@
   },
   "vessels": [
     {
-      "age_minutes": 2293.9,
+      "age_minutes": 2299.1,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
@@ -40,32 +40,27 @@
       }
     },
     {
-      "age_minutes": 34090.5,
+      "age_minutes": 17.7,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
       "latest": {
-        "cog": 112.2,
-        "heading": 118.0,
-        "lat": 1.28765,
-        "lon": 104.13709,
-        "observed_at": "2026-11-25T06:19:43.887870+00:00",
-        "sog": 14.6,
+        "cog": 126.3,
+        "heading": 349.0,
+        "lat": -0.56493,
+        "lon": 130.68894,
+        "observed_at": "2026-12-18T22:17:45.929938+00:00",
+        "sog": 0.5,
         "source": "aisstream"
       },
       "mmsi": "319225500",
       "name": "ABEONA",
-      "place": {
-        "country": "Singapore",
-        "distance_nm": 21.5,
-        "name": "Singapore",
-        "relation": "near"
-      },
+      "place": null,
       "role": "support_vessel",
-      "status": "signal_gap",
+      "status": "current",
       "timezone": {
-        "basis": "place",
-        "name": "Asia/Singapore"
+        "basis": "nautical",
+        "name": "Etc/GMT-9"
       }
     }
   ]
