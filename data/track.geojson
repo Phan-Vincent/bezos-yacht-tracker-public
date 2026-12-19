@@ -5420,8 +5420,8 @@
   "properties": {
     "gap_count": 73,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-19T05:35:18.330985+00:00",
-    "public_data_through": "2026-12-19T05:20:18.330985+00:00"
+    "generated_at": "2026-12-19T05:40:07.608909+00:00",
+    "public_data_through": "2026-12-19T05:25:07.608909+00:00"
   },
   "type": "FeatureCollection"
 }
