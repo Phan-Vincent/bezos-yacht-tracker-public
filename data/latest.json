@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:20:17.180008+00:00",
+  "generated_at": "2026-12-19T00:25:22.279945+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-19T00:05:17.180008+00:00",
+  "public_data_through": "2026-12-19T00:10:22.279945+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-18T23:41:36.316510+00:00",
-      "position_age_minutes": 38.7,
+      "last_accepted_position_at": "2026-12-19T00:05:36.290364+00:00",
+      "position_age_minutes": 19.8,
       "transport_status": "connected"
     }
   },
@@ -16,7 +16,7 @@
   },
   "vessels": [
     {
-      "age_minutes": 2403.9,
+      "age_minutes": 2409.0,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
@@ -40,24 +40,24 @@
       }
     },
     {
-      "age_minutes": 38.7,
+      "age_minutes": 19.8,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
       "latest": {
-        "cog": 305.0,
-        "heading": 112.0,
-        "lat": -0.56418,
-        "lon": 130.68983,
-        "observed_at": "2026-12-18T23:41:36.316510+00:00",
-        "sog": 0.0,
+        "cog": 78.3,
+        "heading": 93.0,
+        "lat": -0.5638,
+        "lon": 130.69286,
+        "observed_at": "2026-12-19T00:05:36.290364+00:00",
+        "sog": 1.4,
         "source": "aisstream"
       },
       "mmsi": "319225500",
       "name": "ABEONA",
       "place": null,
       "role": "support_vessel",
-      "status": "stale",
+      "status": "current",
       "timezone": {
         "basis": "nautical",
         "name": "Etc/GMT-9"
