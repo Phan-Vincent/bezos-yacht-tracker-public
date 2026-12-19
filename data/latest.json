@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:45:27.129545+00:00",
+  "generated_at": "2026-12-19T00:50:17.295738+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-19T00:30:27.129545+00:00",
+  "public_data_through": "2026-12-19T00:35:17.295738+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-19T00:28:11.238476+00:00",
-      "position_age_minutes": 17.3,
+      "last_accepted_position_at": "2026-12-19T00:33:40.420121+00:00",
+      "position_age_minutes": 16.6,
       "transport_status": "connected"
     }
   },
@@ -16,7 +16,7 @@
   },
   "vessels": [
     {
-      "age_minutes": 2429.1,
+      "age_minutes": 2433.9,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
@@ -40,17 +40,17 @@
       }
     },
     {
-      "age_minutes": 17.3,
+      "age_minutes": 16.6,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
       "latest": {
-        "cog": 42.9,
-        "heading": 44.0,
-        "lat": -0.53362,
-        "lon": 130.74194,
-        "observed_at": "2026-12-19T00:28:11.238476+00:00",
-        "sog": 14.6,
+        "cog": 24.1,
+        "heading": 25.0,
+        "lat": -0.51577,
+        "lon": 130.75469,
+        "observed_at": "2026-12-19T00:33:40.420121+00:00",
+        "sog": 14.1,
         "source": "aisstream"
       },
       "mmsi": "319225500",
