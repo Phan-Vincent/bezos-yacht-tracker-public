@@ -4920,8 +4920,8 @@
   "properties": {
     "gap_count": 70,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-20T14:35:30.401256+00:00",
-    "public_data_through": "2026-12-20T14:20:30.401256+00:00"
+    "generated_at": "2026-12-20T14:40:19.549140+00:00",
+    "public_data_through": "2026-12-20T14:25:19.549140+00:00"
   },
   "type": "FeatureCollection"
 }
