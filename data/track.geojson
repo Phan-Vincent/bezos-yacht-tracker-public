@@ -4,10 +4,6 @@
       "geometry": {
         "coordinates": [
           [
-            174.75347,
-            -36.83884
-          ],
-          [
             174.75346,
             -36.83884
           ],
@@ -793,9 +789,9 @@
       "properties": {
         "ended_at": "2026-11-23T07:08:15.259984+00:00",
         "name": "KORU",
-        "point_count": 196,
+        "point_count": 195,
         "segment_index": 0,
-        "started_at": "2026-11-21T05:08:16.125621+00:00",
+        "started_at": "2026-11-21T05:26:14.897860+00:00",
         "vessel_id": "koru"
       },
       "type": "Feature"
@@ -4780,8 +4776,8 @@
   "properties": {
     "gap_count": 70,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-21T05:20:00.438168+00:00",
-    "public_data_through": "2026-12-21T05:05:00.438168+00:00"
+    "generated_at": "2026-12-21T05:25:22.681740+00:00",
+    "public_data_through": "2026-12-21T05:10:22.681740+00:00"
   },
   "type": "FeatureCollection"
 }
