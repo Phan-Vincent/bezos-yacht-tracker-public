@@ -3,6 +3,22 @@
     {
       "confidence": 1.0,
       "details": {
+        "episode_id": 93,
+        "gap_hours": 48.00024589861111,
+        "last_observation_at": "2026-12-19T01:26:04.903618+00:00",
+        "site_url": "https://phan-vincent.github.io/bezos-yacht-tracker-public/"
+      },
+      "id": "signal-gap:93",
+      "lat": -0.38841,
+      "lon": 130.64844,
+      "occurred_at": "2026-12-21T01:26:05.788853+00:00",
+      "type": "SIGNAL_GAP",
+      "vessel_id": "abeona",
+      "vessel_name": "ABEONA"
+    },
+    {
+      "confidence": 1.0,
+      "details": {
         "lat": -16.917673333333333,
         "lon": 145.78340333333333,
         "port": "Cairns",
@@ -929,21 +945,6 @@
     {
       "confidence": 1.0,
       "details": {
-        "episode_id": 41,
-        "gap_hours": 50.36666666666667,
-        "site_url": ""
-      },
-      "id": "signal-restored:41",
-      "lat": 1.30575,
-      "lon": 104.27414,
-      "occurred_at": "2026-09-09T02:05:00+00:00",
-      "type": "SIGNAL_RESTORED",
-      "vessel_id": "abeona",
-      "vessel_name": "ABEONA"
-    },
-    {
-      "confidence": 1.0,
-      "details": {
         "backfilled": true,
         "last_seen_outside_at": "2026-08-17T02:27:00+00:00",
         "lat": -16.91434,
@@ -980,7 +981,7 @@
       "vessel_name": "KORU"
     }
   ],
-  "generated_at": "2026-12-21T01:40:16.846822+00:00",
-  "public_data_through": "2026-12-21T01:25:16.846822+00:00",
+  "generated_at": "2026-12-21T01:45:04.461160+00:00",
+  "public_data_through": "2026-12-21T01:30:04.461160+00:00",
   "schema_version": 1
 }
