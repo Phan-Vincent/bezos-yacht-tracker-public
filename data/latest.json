@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:00:13.328268+00:00",
+  "generated_at": "2026-12-21T00:05:18.840545+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-20T23:45:13.328268+00:00",
+  "public_data_through": "2026-12-20T23:50:18.840545+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-19T01:26:04.903618+00:00",
-      "position_age_minutes": 2794.1,
+      "last_accepted_position_at": "2026-12-20T23:47:13.228760+00:00",
+      "position_age_minutes": 18.1,
       "transport_status": "connected"
     }
   },
@@ -16,31 +16,36 @@
   },
   "vessels": [
     {
-      "age_minutes": 5263.8,
+      "age_minutes": 18.1,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 307.6,
-        "heading": 308.0,
-        "lat": -18.54991,
-        "lon": 146.73772,
-        "observed_at": "2026-12-17T08:16:24+00:00",
-        "sog": 13.4,
-        "source": "vesselapi"
+        "cog": 204.0,
+        "heading": 13.0,
+        "lat": -16.91767,
+        "lon": 145.7834,
+        "observed_at": "2026-12-20T23:47:13.228760+00:00",
+        "sog": 0.0,
+        "source": "aisstream"
       },
       "mmsi": "319225400",
       "name": "KORU",
-      "place": null,
+      "place": {
+        "country": "Australia",
+        "distance_nm": 0.2,
+        "name": "Cairns",
+        "relation": "in_port"
+      },
       "role": "primary_yacht",
-      "status": "signal_gap",
+      "status": "current",
       "timezone": {
-        "basis": "nautical",
-        "name": "Etc/GMT-10"
+        "basis": "place",
+        "name": "Australia/Brisbane"
       }
     },
     {
-      "age_minutes": 2794.1,
+      "age_minutes": 2799.2,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
