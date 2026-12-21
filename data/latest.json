@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T11:05:13.446455+00:00",
+  "generated_at": "2026-12-21T11:10:19.103259+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-21T10:50:13.446455+00:00",
+  "public_data_through": "2026-12-21T10:55:19.103259+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-21T10:14:14.380927+00:00",
-      "position_age_minutes": 51.0,
+      "last_accepted_position_at": "2026-12-21T10:50:14.673247+00:00",
+      "position_age_minutes": 20.1,
       "transport_status": "connected"
     }
   },
@@ -16,16 +16,16 @@
   },
   "vessels": [
     {
-      "age_minutes": 51.0,
+      "age_minutes": 20.1,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 296.5,
+        "cog": 42.7,
         "heading": 13.0,
-        "lat": -16.91767,
+        "lat": -16.91768,
         "lon": 145.7834,
-        "observed_at": "2026-12-21T10:14:14.380927+00:00",
+        "observed_at": "2026-12-21T10:50:14.673247+00:00",
         "sog": 0.0,
         "source": "aisstream"
       },
@@ -38,14 +38,14 @@
         "relation": "in_port"
       },
       "role": "primary_yacht",
-      "status": "stale",
+      "status": "current",
       "timezone": {
         "basis": "place",
         "name": "Australia/Brisbane"
       }
     },
     {
-      "age_minutes": 3459.1,
+      "age_minutes": 3464.2,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
