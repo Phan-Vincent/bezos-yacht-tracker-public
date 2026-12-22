@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T03:55:07.002146+00:00",
+  "generated_at": "2026-12-22T04:00:15.755130+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-22T03:40:07.002146+00:00",
+  "public_data_through": "2026-12-22T03:45:15.755130+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
       "last_accepted_position_at": "2026-12-22T01:57:26.887928+00:00",
-      "position_age_minutes": 117.7,
+      "position_age_minutes": 122.8,
       "transport_status": "connected"
     }
   },
@@ -16,18 +16,18 @@
   },
   "vessels": [
     {
-      "age_minutes": 117.7,
+      "age_minutes": 122.0,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 334.8,
+        "cog": 335.1,
         "heading": 335.0,
-        "lat": -16.43345,
-        "lon": 145.63468,
-        "observed_at": "2026-12-22T01:57:26.887928+00:00",
-        "sog": 13.2,
-        "source": "aisstream"
+        "lat": -16.43069,
+        "lon": 145.63334,
+        "observed_at": "2026-12-22T01:58:16+00:00",
+        "sog": 13.0,
+        "source": "vesselapi"
       },
       "mmsi": "319225400",
       "name": "KORU",
@@ -40,7 +40,7 @@
       }
     },
     {
-      "age_minutes": 4469.0,
+      "age_minutes": 4474.2,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
