@@ -4528,8 +4528,8 @@
   "properties": {
     "gap_count": 66,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-22T15:40:15.035557+00:00",
-    "public_data_through": "2026-12-22T15:25:15.035557+00:00"
+    "generated_at": "2026-12-22T15:45:18.388761+00:00",
+    "public_data_through": "2026-12-22T15:30:18.388761+00:00"
   },
   "type": "FeatureCollection"
 }
