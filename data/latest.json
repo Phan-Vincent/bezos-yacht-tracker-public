@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T01:10:30.427654+00:00",
+  "generated_at": "2026-12-22T01:15:19.626015+00:00",
   "pairing": null,
-  "public_data_through": "2026-12-22T00:55:30.427654+00:00",
+  "public_data_through": "2026-12-22T01:00:19.626015+00:00",
   "public_delay_minutes": 15,
   "schema_version": 1,
   "source_activity": {
     "aisstream": {
-      "last_accepted_position_at": "2026-12-22T00:51:57.398226+00:00",
-      "position_age_minutes": 18.6,
+      "last_accepted_position_at": "2026-12-22T00:58:37.078404+00:00",
+      "position_age_minutes": 16.7,
       "transport_status": "connected"
     }
   },
@@ -16,16 +16,16 @@
   },
   "vessels": [
     {
-      "age_minutes": 18.6,
+      "age_minutes": 16.7,
       "association": "publicly_reported_bezos",
       "id": "koru",
       "imo": "9857298",
       "latest": {
-        "cog": 331.0,
-        "heading": 330.0,
-        "lat": -16.62851,
-        "lon": 145.77645,
-        "observed_at": "2026-12-22T00:51:57.398226+00:00",
+        "cog": 324.6,
+        "heading": 325.0,
+        "lat": -16.60776,
+        "lon": 145.76274,
+        "observed_at": "2026-12-22T00:58:37.078404+00:00",
         "sog": 13.2,
         "source": "aisstream"
       },
@@ -33,7 +33,7 @@
       "name": "KORU",
       "place": {
         "country": "Australia",
-        "distance_nm": 17.5,
+        "distance_nm": 18.8,
         "name": "Cairns",
         "relation": "near"
       },
@@ -45,7 +45,7 @@
       }
     },
     {
-      "age_minutes": 4304.4,
+      "age_minutes": 4309.2,
       "association": "publicly_reported_koru_support",
       "id": "abeona",
       "imo": "9899349",
