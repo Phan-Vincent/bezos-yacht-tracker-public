@@ -3628,8 +3628,8 @@
   "properties": {
     "gap_count": 61,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-25T06:25:15.128005+00:00",
-    "public_data_through": "2026-12-25T06:10:15.128005+00:00"
+    "generated_at": "2026-12-25T06:30:06.587241+00:00",
+    "public_data_through": "2026-12-25T06:15:06.587241+00:00"
   },
   "type": "FeatureCollection"
 }
