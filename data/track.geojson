@@ -1800,8 +1800,8 @@
   "properties": {
     "gap_count": 42,
     "gap_threshold_minutes": 90,
-    "generated_at": "2026-12-31T09:20:08.131092+00:00",
-    "public_data_through": "2026-12-31T09:05:08.131092+00:00"
+    "generated_at": "2026-12-31T09:25:12.382117+00:00",
+    "public_data_through": "2026-12-31T09:10:12.382117+00:00"
   },
   "type": "FeatureCollection"
 }
