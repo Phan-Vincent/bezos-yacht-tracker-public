@@ -1728,8 +1728,8 @@
   "properties": {
     "gap_count": 35,
     "gap_threshold_minutes": 90,
-    "generated_at": "2027-01-02T02:55:18.381971+00:00",
-    "public_data_through": "2027-01-02T02:40:18.381971+00:00"
+    "generated_at": "2027-01-02T03:00:02.375304+00:00",
+    "public_data_through": "2027-01-02T02:45:02.375304+00:00"
   },
   "type": "FeatureCollection"
 }
